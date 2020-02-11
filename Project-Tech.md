@@ -35,8 +35,8 @@ _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen naar wat voor muziek 
 ```
 **Uren verdeling HTML**
 
-HTML: 10 uur
-CSS: 10 uur
-Javascript: 20 uur
-Node.JS: 20 uur
+* HTML: 10 uur
+* CSS: 10 uur
+* Javascript: 20 uur
+* Node.JS: 20 uur
 
