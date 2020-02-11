@@ -15,7 +15,7 @@ _Wanneer ... wil ik ... zodat ik ..._
 Job Story:
 
 _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen naar wat voor muziek diegene luistert **zodat ik** kan zien of we dezelfde smaak hebben._ 
-
+```html
 <body>
  <section>
   <h1></h1>
@@ -32,7 +32,7 @@ _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen naar wat voor muziek 
   </a>
  </section>
 </body
-
+```
 **Uren verdeling HTML**
 
 HTML: 10 uur
