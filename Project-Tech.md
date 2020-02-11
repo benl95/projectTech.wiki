@@ -11,3 +11,7 @@ _Wanneer ... wil ik ... zodat ik ..._
 5. **Wanneer** ik op zoek ben naar matches **wil ik** in een bepaalde stad kunnen zoeken **zodat ik** matches krijg in de stad waar ik woon. 
 
 ## HTML breakdown job story
+
+Job Story:
+
+_**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen naar wat voor muziek diegene luistert **zodat ik** kan zien of we dezelfde smaak hebben._ 
