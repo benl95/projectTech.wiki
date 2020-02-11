@@ -16,7 +16,7 @@ Job Story:
 
 _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen naar wat voor muziek diegene luistert **zodat ik** kan zien of we dezelfde smaak hebben._ 
 
-<html>
+<body>
  <section>
   <h1></h1>
    <img>
@@ -31,6 +31,12 @@ _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen naar wat voor muziek 
    <button></button>
   </a>
  </section>
-</html>
+</body
 
 **Uren verdeling HTML**
+
+HTML: 10 uur
+CSS: 10 uur
+Javascript: 20 uur
+Node.JS: 20 uur
+
