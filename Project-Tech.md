@@ -132,7 +132,7 @@ Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar get
 - Favorite
 - Timeline
 
-# Week 2 
+## Host a static website via Github pages
 
 https://github.com/turiguilano/githubpages
 
