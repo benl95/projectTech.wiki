@@ -1,0 +1,131 @@
+# Competitor Analysis
+
+## Gamerdating.com
+
+Gamerdating.com is een dating website voor gamers om andere gamers te vinden en potentieel te daten. Gebruikers worden iedere maand beloond met gratis games en de games variëren op basis van het abonnement die ze op de website hebben.   
+
+## User Intentions
+
+- Looking for love
+- Looking for fun
+- Looking for friends
+
+## User Search
+
+- Man looking for woman
+- Man looking for man
+- Woman looking for men
+- Woman looking for Woman
+- Looking for Agender/Adrogynous/Two-spirit/Genderfluid/Gender nonconforming/Gender Questioning/Gender Queer/Inter Sex/Pan sex/Trans Man/Trans Woman/Transmaculine/Tranfeminine/Other/Bisexual
+
+## User Actions
+
+- Registering
+- Fill profile 
+- Choose membership
+- Like/Don't Like
+- 'Find a date'
+- Send friend request
+- Send message (Paid membership)
+- 1UP User
+- Collect free games
+- Read news
+
+## Playful user interactions
+
+- Ranking 
+- 1UP User
+- Add friends
+- Collect games
+- Add your favorite games
+
+# Tinder
+
+Tinder is een datingapplicatie voor smartphones die gebruikers elkaar laat beoordelen op basis van hun profielfoto's en bio. Dit kunnen ze doen door naar recht (interesse) te swipen of naar links (geen interesse). Indien beide gebruikers aan hebben gegeven geïnteresseerd te zijn in elkaar worden zij een 'match' en kunnen vervolgens met elkaar chatten om uiteindelijk op een date te kunnen gaan. 
+
+## User intentions
+
+- Looking for relationship
+- Looking for fun
+- Looking for date
+
+## User search 
+
+- Man looking for women
+- Woman looking for men
+- Man looking for men
+- Woman looking for women
+
+## User actions 
+
+- Registering
+- Uploading profile picture
+- Update/write something in your bio
+- Chatting
+- Upgrade account (Tinder Plus & Gold)
+
+## Playful user interactions
+
+- Swipe right
+- Swipe left
+- 'Super' like
+- Sending gif's
+- Sending images
+
+# Lexa
+
+Lexa is een dating-service opgericht in 2002 door Rob Koster en Nathan Skwortsow. Lexa behoort tot één van de grote online dating websites. 
+
+## User intentions
+
+- Dating
+- Looking for a relationship 
+
+## User search
+
+- Ik zoek een man
+- Ik zoek een vrouw
+- Regio 
+- Leeftijd tussen .. en .. 
+
+## User actions 
+
+- Registering
+- Filling out profile
+- Search for singles 
+- Chat 
+
+## Playful user interactions
+
+- Favorieten
+- Flirt
+- Boost kopen
+- Populaire singles
+- Incognito (anoniem singles bekijken)
+
+# Happn 
+
+Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar getoond worden wanneer ze bij elkaar in de buurt zijn of in het verleden elkaar hebben voorbij gelopen. Gebruikers kunnen elkaar 'liken' of 'disliken' en vervolgens met elkaar chatten als zij een match zijn. 
+
+## User intentions
+
+- Looking for fun
+- Looking for friends
+- Looking for love
+
+## User search 
+
+- Man looking for women
+- Woman looking for men
+- Man looking for men
+- Woman looking for women
+
+## User actions 
+
+- Like/Dislike
+- Chat
+
+## Playful user interactions
+
+- Favorite
+- Timeline
