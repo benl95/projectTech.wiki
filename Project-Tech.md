@@ -1,3 +1,5 @@
+# Week 2
+
 # Competitor Analysis
 
 ## Gamerdating.com
@@ -129,3 +131,11 @@ Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar get
 
 - Favorite
 - Timeline
+
+# Week 2 
+
+https://github.com/turiguilano/githubpages
+
+Nieuwe repository aangemaakt en locally gekloond. Vervolgens een /docs directory aangemaakt en daarin een index.html file. De wijzigingen gepushed naar git om vervolgens de statische website via Github te hosten. 
+
+Te vinden op: https://benl95.github.io/staticwebsite/
