@@ -139,3 +139,19 @@ https://github.com/turiguilano/githubpages
 Nieuwe repository aangemaakt en locally gekloond. Vervolgens een /docs directory aangemaakt en daarin een index.html file. De wijzigingen gepushed naar git om vervolgens de statische website via Github te hosten. 
 
 Te vinden op: https://benl95.github.io/staticwebsite/
+
+## Linters research 
+
+According to Wikipedia:
+
+_is a tool that analyzes source code to flag programming errors, bugs, stylistic errors and suspicious constructs._
+
+Linters can perform static analysis, enforce configuration flags, check for compliance with a given style-guide or security rule and a lot more. Linters are also used as a way to standardize code. Standardizing your code is a great way to move the conversation to a more productive level.
+
+There are lots of linters for different programming languages, configuration files and software integrations.
+
+Some examples of for linters for Javascript are:
+
+* ESLint
+* JSHint
+* JSLint
