@@ -17,42 +17,42 @@ Job Story:
 _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien of we naar dezelfde muziek luisteren **zodat ik** kan zien of we dezelfde smaak hebben._ 
 ```html
 <body>
-<main>
 
 <header>
  <nav>
  </nav>
 </header>
 
-<section class='grid'>
+<main>
+ <section class='grid'>
 
- <section id='profile-info>
-  <h1></h1>
-  <h2></h2>
- </section>
-
- <section id='bio'>
-  <p></p>
- </section>
-
- <section id='spotify-playlist>
-  <h3>Featured songs Spotify playlist<h3>
-   <ul>
-    <li>
-     <img>
-     <h4></h4>
-     <p></p>
-    </li>
-    <li>
-     <img>
-     <h4></h4>
-     <p></p>
-    </li>
-   </ul>
+  <section id='profile-info>
+   <h1></h1>
+   <h2></h2>
   </section>
 
-  <section id='like-dislike-button>
+  <section id='bio'>
+   <p></p>
   </section>
+
+  <section id='spotify-playlist>
+   <h3>Featured songs Spotify playlist<h3>
+    <ul>
+     <li>
+      <img>
+      <h4></h4>
+      <p></p>
+     </li>
+     <li>
+      <img>
+      <h4></h4>
+      <p></p>
+     </li>
+    </ul>
+   </section>
+
+   <section id='like-dislike-button>
+   </section>
 
  </section>
 </main>
