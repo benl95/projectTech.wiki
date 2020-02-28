@@ -20,10 +20,8 @@ _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien of we naar dezel
 <main>
 
 <header>
-
  <nav>
  </nav>
-
 </header>
 
 <section class='grid'>
@@ -51,6 +49,9 @@ _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien of we naar dezel
      <p></p>
     </li>
    </ul>
+  </section>
+
+  <section id='like-dislike-button>
   </section>
 
  </section>
