@@ -54,8 +54,8 @@ _**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien of we naar dezel
    <section id='like-dislike-button>
    </section>
 
- </section>
-</main>
+  </section>
+ </main>
 </body
 ```
 **Uren verdeling HTML**
