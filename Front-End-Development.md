@@ -14,7 +14,7 @@ _Wanneer ... wil ik ... zodat ik ..._
 
 Job Story:
 
-_**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen naar wat voor muziek diegene luistert **zodat ik** kan zien of we dezelfde smaak hebben._ 
+_**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien of we naar dezelfde muziek luisteren **zodat ik** kan zien of we dezelfde smaak hebben._ 
 ```html
 <body>
  <section>
