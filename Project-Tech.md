@@ -140,6 +140,8 @@ Nieuwe repository aangemaakt en locally gekloond. Vervolgens een /docs directory
 
 Te vinden op: https://benl95.github.io/staticwebsite/
 
+# Week 3
+
 ## Linters research 
 
 According to Wikipedia:
