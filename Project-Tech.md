@@ -109,6 +109,19 @@ Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar get
 - Favorite
 - Timeline
 
+Inzichten:
+
+The functionalities of the dating applicaties are for the biggest part pretty much the same. 
+
+- Users can register
+- Users can like/super like each other
+- Users can send each other messages
+- Users can fill in their preferences when they are searching for matches. 
+
+What I saw in these applications is that the screen flows are pretty simple and minimalistic. The designs of Happn and Tinder are minimalistic and pleasing to the eye. 
+
+For the design of my dating application I will use a minimalistic design, because I think this will make the experience for the user better.
+
 ## Style guide 
 
 <img width="599" alt="Schermafbeelding 2020-03-19 om 20 50 14" src="https://user-images.githubusercontent.com/43675725/77109158-bb7aac80-6a23-11ea-9be3-34ff71f88a73.png">
@@ -246,6 +259,23 @@ Must have:
 - Update songs 
 - Make users
 
+# Week 5 
+
+Branch based workflow:
+
+The corea idea behind branches is that all feature development should take place in a dedicated branch instead of the master branch. This makes it easy for multiple developer to work on a particular feature without changing the master code. This also means that the master code will never contain broken code.
+
+Pull-request: 
+
+The git pull command is used to fetch and download content from a remote repository and immediately update the local repository to match that content.The git pull command is a combination of two other commands: git fetch and git merge.
+
+Merging: 
+
+Merging is incorporating changes from the named commits into the current branch. When a developer is done working on a feature he/she can merge the code into the master branch.
+
+Forking: 
+
+Forking is copying a repo, with all its history for me to commit to. Forking can be used when you want to contribute to someone else's project or you want to use it as a starting point for your own project. 
 
 
 
