@@ -139,6 +139,22 @@ The order to commit something to Git and save it is:
 
 ## Homework
 
+## Job Stories
+
+_Wanneer ... wil ik ... zodat ik ..._
+
+1. **Wanneer** ik een match krijg **wil ik** deze een bericht sturen **zodat ik** kennis kan maken. 
+2. **Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien naar wat voor muziek diegene luistert **zodat ik** kan zien of we dezelfde smaak hebben. 
+3. **Wanneer** een match na een kennismaking niet een match blijkt **wil ik** deze kunnen verwijderen, **zodat ik** alleen gekwalificeerde matches heb. 
+4. **Wanneer** ik een match heb gemaakt **wil ik** daar een melding van krijgen **zodat ik** daarna met diegene kan chatten. 
+5. **Wanneer** ik op zoek ben naar matches **wil ik** in een bepaalde stad kunnen zoeken **zodat ik** matches krijg in de stad waar ik woon. 
+
+## HTML breakdown job story
+
+Job Story:
+
+_**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien of we naar dezelfde muziek luisteren **zodat ik** kan zien of we dezelfde smaak hebben._ 
+
 ### Design screens based on the style guide:
 
 ![Dating UI](https://user-images.githubusercontent.com/43675725/77110451-e534d300-6a25-11ea-94a4-8baa60e4746f.png)![Settings menu](https://user-images.githubusercontent.com/43675725/77110446-e36b0f80-6a25-11ea-965c-9c3682dc26d4.png)![Add songs](https://user-images.githubusercontent.com/43675725/77110448-e534d300-6a25-11ea-8d6e-8bc9b33d185b.png)![My playlist](https://user-images.githubusercontent.com/43675725/77110457-e6fe9680-6a25-11ea-9f86-0cc2660e3478.png)![iPhone X-XS-11 Pro – 1](https://user-images.githubusercontent.com/43675725/77110456-e6660000-6a25-11ea-8e6e-2a4a0009a5ff.png)
@@ -167,20 +183,12 @@ Instead of cluttering the code by generating HTML using string concatenating etc
 
 For instance in the example bellow you pass in an array foo to the template engine which then interpolates (replaces the placeholder ${data}) with item i from the array foo:
 
-//pseudo code
-`
-<table>
- <tr>
-   for each variable data in foo
-    <td>${data}</td>`
-   end
- <tr>
-</table>
-`
+```html
+<header> {{>title}} </header>
 
-EJS
+```
 
-Handlebars
+Source: https://stackoverflow.com/questions/9547028/what-is-a-template-engine
 
-Pug
+I chose for the templating engine Handlebars because out of the three template engines it seemed like the most obvious one to me and I could actually understand how it worked. 
 
