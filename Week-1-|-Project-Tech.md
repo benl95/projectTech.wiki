@@ -111,6 +111,6 @@ Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar get
 
 ## Style guide 
 
-![Uploading Schermafbeelding 2020-03-19 om 20.50.14.png…]()
+<img width="599" alt="Schermafbeelding 2020-03-19 om 20 50 14" src="https://user-images.githubusercontent.com/43675725/77109158-bb7aac80-6a23-11ea-9be3-34ff71f88a73.png">
 
 
