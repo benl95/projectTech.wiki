@@ -1,0 +1,116 @@
+# Week 1
+
+In the first week of Project Tech the project we will be working on for the coming 8 weeks had been introduced and explained to us. The assignment is to design and build a web application of a dating site based on HTML/CSS/Javascript/Node.js and MongoDB. 
+
+The first 6 weeks of the project starts of with an individual assignment where we design and build a feature of a dating application. 
+
+During the first lesson we got introduced to Github where we will be working in to store the progress of the application and our personal wiki. 
+
+`Git is a version control system for tracking changes in your computer files and coordinating work on those files among other people`
+
+Git makes it easier to work on a project individually and in group projects, because there will always be a central point where the project will be stored. 
+
+**What I learned and did:**
+
+1. In the first week we learned the basics of markdown through an interactive tutorial. 
+2. Learned the basics of Github through Github - Octocat assignment: https://github.com/cmda-bt/pt-course-19-20/issues/55
+3. Did research on existing dating platforms, created a benchmark and a styleguide:
+
+## Benchmark
+
+# Tinder 
+
+Tinder is een datingapplicatie voor smartphones die gebruikers elkaar laat beoordelen op basis van hun profielfoto's en bio. Dit kunnen ze doen door naar recht (interesse) te swipen of naar links (geen interesse). Indien beide gebruikers aan hebben gegeven geïnteresseerd te zijn in elkaar worden zij een 'match' en kunnen vervolgens met elkaar chatten om uiteindelijk op een date te kunnen gaan. 
+
+## User intentions
+
+- Looking for relationship
+- Looking for fun
+- Looking for date
+
+## User search 
+
+- Man looking for women
+- Woman looking for men
+- Man looking for men
+- Woman looking for women
+
+## User actions 
+
+- Registering
+- Uploading profile picture
+- Update/write something in your bio
+- Chatting
+- Upgrade account (Tinder Plus & Gold)
+
+## Playful user interactions
+
+- Swipe right
+- Swipe left
+- 'Super' like
+- Sending gif's
+- Sending images
+
+# Lexa
+
+Lexa is een dating-service opgericht in 2002 door Rob Koster en Nathan Skwortsow. Lexa behoort tot één van de grote online dating websites. 
+
+## User intentions
+
+- Dating
+- Looking for a relationship 
+
+## User search
+
+- Ik zoek een man
+- Ik zoek een vrouw
+- Regio 
+- Leeftijd tussen .. en .. 
+
+## User actions 
+
+- Registering
+- Filling out profile
+- Search for singles 
+- Chat 
+
+## Playful user interactions
+
+- Favorieten
+- Flirt
+- Boost kopen
+- Populaire singles
+- Incognito (anoniem singles bekijken)
+
+# Happn 
+
+Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar getoond worden wanneer ze bij elkaar in de buurt zijn of in het verleden elkaar hebben voorbij gelopen. Gebruikers kunnen elkaar 'liken' of 'disliken' en vervolgens met elkaar chatten als zij een match zijn. 
+
+## User intentions
+
+- Looking for fun
+- Looking for friends
+- Looking for love
+
+## User search 
+
+- Man looking for women
+- Woman looking for men
+- Man looking for men
+- Woman looking for women
+
+## User actions 
+
+- Like/Dislike
+- Chat
+
+## Playful user interactions
+
+- Favorite
+- Timeline
+
+## Style guide 
+
+
+
+
