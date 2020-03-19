@@ -149,4 +149,38 @@ The order to commit something to Git and save it is:
 
 Created the static website with the template engine Handlebars. I chose the template engine Handlebars because it seemed like the most beginner friendly template engine and the use of handlebars was pretty simple. 
 
+# Week 3
+
+During this lab I got feedback on my static website. I got the following feedback: 
+
+https://github.com/cmda-bt/pt-course-19-20/issues/109
+
+## Homework 
+
+### Research on templating engines and packages:
+
+Templating engine:
+
+JavaScript template engines are often used when writing thick JS-clients or as "normal" template engines when using server-side js like Node.js.
+
+Instead of cluttering the code by generating HTML using string concatenating etc., you instead use a template and interpolate the variable in them.
+
+For instance in the example bellow you pass in an array foo to the template engine which then interpolates (replaces the placeholder ${data}) with item i from the array foo:
+
+//pseudo code
+`
+<table>
+ <tr>
+   for each variable data in foo
+    <td>${data}</td>`
+   end
+ <tr>
+</table>
+`
+
+EJS
+
+Handlebars
+
+Pug
 
