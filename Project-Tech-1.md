@@ -139,5 +139,11 @@ The order to commit something to Git and save it is:
 
 ## Homework
 
+Design screens based on the style guide:
 
+![Settings menu](https://user-images.githubusercontent.com/43675725/77110446-e36b0f80-6a25-11ea-965c-9c3682dc26d4.png)
+![Add songs](https://user-images.githubusercontent.com/43675725/77110448-e534d300-6a25-11ea-8d6e-8bc9b33d185b.png)
+![Dating UI](https://user-images.githubusercontent.com/43675725/77110451-e534d300-6a25-11ea-94a4-8baa60e4746f.png)
+![iPhone X-XS-11 Pro – 1](https://user-images.githubusercontent.com/43675725/77110456-e6660000-6a25-11ea-8e6e-2a4a0009a5ff.png)
+![My playlist](https://user-images.githubusercontent.com/43675725/77110457-e6fe9680-6a25-11ea-9f86-0cc2660e3478.png)
 
