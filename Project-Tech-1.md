@@ -117,12 +117,27 @@ Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar get
 
 During the second week I did the assignment **Run the command line** in the terminal. This tutorial learns you the basics of working in the command line. 
 
-What I learned:
+**What I learned:**
 
 - ls = print files in the directory you are currently working in
 - cd <directory> = change directory to given directory 
 - mkdir <directory> = create new directory 
 
+## Host a static website via Github pages
+
+https://github.com/turiguilano/githubpages
+
+Made a new repo and cloned it locally. Created a /docs directory with a index.html file in it. Pushed the changes to git and hosted the static website on Github.
+
+**What I Learned:**
+
+The order to commit something to Git and save it is:
+
+1. git add .<file> or git add . 
+2. git commit -m "commit message"
+3. git push
+
+## Homework
 
 
 
