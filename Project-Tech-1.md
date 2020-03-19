@@ -211,5 +211,42 @@ Express is a Node.js module web framework. I will be using express to host the w
 
 I will be using Nodemon as package because it automatically refreshes the Node application when the files change in the directory. This makes my work flow easier and more efficient. 
 
+# Week 4
+
+## Linters research 
+
+According to Wikipedia:
+
+_is a tool that analyzes source code to flag programming errors, bugs, stylistic errors and suspicious constructs._
+
+Linters can perform static analysis, enforce configuration flags, check for compliance with a given style-guide or security rule and a lot more. Linters are also used as a way to standardize code. Standardizing your code is a great way to move the conversation to a more productive level.
+
+There are lots of linters for different programming languages, configuration files and software integrations.
+
+Some examples of for linters for Javascript are:
+
+* ESLint
+* JSHint
+* JSLint
+
+I installed the ESLint package and used the Wes Bos configuration in combination with the npm package Prettier. 
+This makes the code structured and easy to read for other people. The use of the package Prettier seems really obvious to me. On the other hand I understand why ESLint is used, but right now I don't really see it as a added value to my workflow. 
+
+## MoScoW Method
+
+Job story:
+
+_**Wanneer** ik iemand zijn profiel zie, **wil ik** kunnen zien of we naar dezelfde muziek luisteren **zodat ik** kan zien of we dezelfde smaak hebben._ 
+
+Must have:
+
+- Form to add songs to playlist
+- Database to store the songs in
+- Render the songs from the database to the template engine
+- Update songs 
+- Make users
+
+
+
 
 
