@@ -192,3 +192,24 @@ Source: https://stackoverflow.com/questions/9547028/what-is-a-template-engine
 
 I chose for the templating engine Handlebars because out of the three template engines it seemed like the most obvious one to me and I could actually understand how it worked. 
 
+Packages: 
+
+The packages I will be using are the following:
+
+1. Handlebars
+2. Body-parser
+
+Body-parser is a middleware that parses incoming request bodies in a middleware before your handler, available under the req.body property.
+
+I will be using body-parser for the form I'm going to create so users can add songs to their playlist.
+
+3. Express 
+
+Express is a Node.js module web framework. I will be using express to host the website locally.
+
+4. Nodemon 
+
+I will be using Nodemon as package because it automatically refreshes the Node application when the files change in the directory. This makes my work flow easier and more efficient. 
+
+
+
