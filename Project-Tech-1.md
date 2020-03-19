@@ -113,4 +113,16 @@ Happn is een op locatie gebaseerde dating-app waar gebruikers pas aan elkaar get
 
 <img width="599" alt="Schermafbeelding 2020-03-19 om 20 50 14" src="https://user-images.githubusercontent.com/43675725/77109158-bb7aac80-6a23-11ea-9be3-34ff71f88a73.png">
 
+## Week 2
+
+During the second week I did the assignment **Run the command line** in the terminal. This tutorial learns you the basics of working in the command line. 
+
+What I learned:
+
+- ls = print files in the directory you are currently working in
+- cd <directory> = change directory to given directory 
+- mkdir <directory> = create new directory 
+
+
+
 
